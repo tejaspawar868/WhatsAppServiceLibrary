@@ -1,0 +1,12 @@
+C:\Users\HP\source\repos\WhatsAppServiceLibrary\WhatsAppServiceLibrary\bin\Debug\net8.0\WhatsAppServiceLibrary.deps.json
+C:\Users\HP\source\repos\WhatsAppServiceLibrary\WhatsAppServiceLibrary\bin\Debug\net8.0\WhatsAppServiceLibrary.dll
+C:\Users\HP\source\repos\WhatsAppServiceLibrary\WhatsAppServiceLibrary\bin\Debug\net8.0\WhatsAppServiceLibrary.pdb
+C:\Users\HP\source\repos\WhatsAppServiceLibrary\WhatsAppServiceLibrary\obj\Debug\net8.0\WhatsAppServiceLibrary.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\WhatsAppServiceLibrary\WhatsAppServiceLibrary\obj\Debug\net8.0\WhatsAppServiceLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\WhatsAppServiceLibrary\WhatsAppServiceLibrary\obj\Debug\net8.0\WhatsAppServiceLibrary.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\WhatsAppServiceLibrary\WhatsAppServiceLibrary\obj\Debug\net8.0\WhatsAppServiceLibrary.AssemblyInfo.cs
+C:\Users\HP\source\repos\WhatsAppServiceLibrary\WhatsAppServiceLibrary\obj\Debug\net8.0\WhatsAppServiceLibrary.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\WhatsAppServiceLibrary\WhatsAppServiceLibrary\obj\Debug\net8.0\WhatsAppServiceLibrary.dll
+C:\Users\HP\source\repos\WhatsAppServiceLibrary\WhatsAppServiceLibrary\obj\Debug\net8.0\refint\WhatsAppServiceLibrary.dll
+C:\Users\HP\source\repos\WhatsAppServiceLibrary\WhatsAppServiceLibrary\obj\Debug\net8.0\WhatsAppServiceLibrary.pdb
+C:\Users\HP\source\repos\WhatsAppServiceLibrary\WhatsAppServiceLibrary\obj\Debug\net8.0\ref\WhatsAppServiceLibrary.dll
